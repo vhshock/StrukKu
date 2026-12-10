@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StrukKu</string>
+    <string name="share_scan_label">Scan Struk (StrukKu)</string>
+    <string name="nav_buat_struk">Buat Struk</string>
+    <string name="nav_riwayat">Riwayat</string>
+    <string name="nav_rekap">Rekap</string>
+    <string name="nav_pengaturan">Toko &amp; Printer</string>
+    <string name="disclaimer_agen">Struk dari agen, bukan bukti resmi bank</string>
+    <string name="default_store_name">Konter Berkah Jaya</string>
+    <string name="default_store_footer">Terima kasih atas kepercayaan Anda. Simpan struk ini sebagai bukti transaksi agen.</string>
+    <string name="error_bluetooth_unsupported">Perangkat ini tidak mendukung Bluetooth.</string>
+    <string name="error_bluetooth_off">Bluetooth sedang mati. Aktifkan Bluetooth terlebih dahulu di pengaturan HP.</string>
+    <string name="error_bluetooth_permission">Izin Bluetooth diperlukan untuk mencari dan menghubungkan printer thermal.</string>
+    <string name="error_printer_not_selected">Belum ada printer thermal yang dipilih. Pilih printer di menu Toko &amp; Printer.</string>
+    <string name="error_printer_connect_failed">Gagal terhubung ke printer. Pastikan printer menyala, baterai cukup, dalam jangkauan, dan sudah dipasangkan (pair) di Bluetooth HP.</string>
+</resources>

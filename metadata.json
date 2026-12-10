@@ -1,0 +1,6 @@
+{
+  "name": "StrukKu",
+  "description": "Aplikasi cetak struk transaksi thermal Bluetooth ESC/POS offline untuk agen transfer dan konter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
